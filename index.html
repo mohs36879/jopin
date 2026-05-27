@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>⚡ چــوبين ⚡</title>
+
+  <style>
+
+    {
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      direction:rtl;
+      background:linear-gradient(135deg,#050816,#0f172a,#1e3a8a);
+      background-size:400% 400%;
+      animation:bgMove 10s ease infinite;
+    }
+
+    @keyframes bgMove{
+      0%{
+        background-position:0% 50%;
+      }
+
+      50%{
+        background-position:100% 50%;
+      }
+
+      100%{
+        background-position:0% 50%;
+      }
+    }
+
+    .card{
+      position:relative;
+      width:90%;
+      max-width:750px;
+      padding:40px;
+      border-radius:25px;
+      background:rgba(255,255,255,0.08);
+      backdrop-filter:blur(10px);
+      border:1px solid rgba(255,255,255,0.15);
+      text-align:center;
+      box-shadow:0 0 40px rgba(0,0,0,0.5);
+      animation:fadeIn 2s ease;
+    }
+
+    h1{
+      color:#00e5ff;
+      font-size:60px;
+      margin-bottom:20px;
+      text-shadow:0 0 20px #00e5ff;
+      letter-spacing:3px;
+    }
+
+    .subtitle{
+      color:white;
+      font-size:20px;
+      margin-bottom:30px;
+      opacity:0.8;
+    }
+
+    p{
+      color:white;
+      font-size:24px;
+      line-height:2;
+    }
+
+    .highlight{
+      color:#00e5ff;
+      font-weight:bold;
+      text-shadow:0 0 15px #00e5ff;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    .lightning{
+      position:absolute;
+      color:#00e5ff;
+      font-size:30px;
+      animation:float 5s linear infinite;
+      opacity:0.7;
+    }
+
+    @keyframes float{
+      from{
+        transform:translateY(100vh);
+        opacity:1;
+      }
+
+      to{
+        transform:translateY(-10vh);
+        opacity:0;
+      }
+    }
+
+    .footer{
+      margin-top:30px;
+      color:#ffffff;
+      font-size:18px;
+      opacity:0.7;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <h1>⚡ چــوبين ⚡</h1>
+
+    <div class="subtitle">
+      الوحيد اللي مفيش زيه 👑
+    </div>
+
+    <p>
+      في ناس عادية...<br>
+      وفي ناس حضورها مختلف.<br><br>
+
+      <span class="highlight">چوبين</span>
+      واحد من الناس اللي وجودهم لوحده طاقة 🔥<br><br>
+
+      ستايل، هيبة، شخصية،
+      وثقة تخلي أي مكان ينور بيه.<br><br>
+
+      حتى في أصعب الأيام،
+      لسه واقف أقوى من الكل.<br><br>
+
+      أوعى تفقد شغفك،
+      لأن الأساطير عمرها ما بتختفي ✨<br><br>
+
+      كمل يا ملك 👑
+    </p>
+
+    <div class="footer">
+      Made with ❤️ for Joppiin
+    </div>
+
+  </div>
+
+  <script>
+
+    function createLightning(){
+
+      const light = document.createElement("div");
+
+      light.classList.add("lightning");
+
+      light.innerHTML = "⚡";
+
+      light.style.left = Math.random() 100 + "vw";
+
+      light.style.fontSize =
+      (20 + Math.random() * 40) + "px";
+
+      light.style.animationDuration =
+      (3 + Math.random() * 5) + "s";
+
+      document.body.appendChild(light);
+
+      setTimeout(() => {
+        light.remove();
+      },7000);
+
+    }
+
+    setInterval(createLightning,300);
+
+  </script>
+
+</body>
+</html>
